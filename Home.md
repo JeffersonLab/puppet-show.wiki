@@ -6,7 +6,7 @@
 By default the Puppeteer library will download it's own instance of Chromium, and it might not run on your server.  To determine whether you have this issue you can attempt to manually launch Chromium from _node_modules/puppeteer/.local-chromium_.
 See the following resources for solutions: 
    * [Puppeteer Troubleshooting Guide](https://github.com/GoogleChrome/puppeteer/blob/master/docs/troubleshooting.md)
-   * [Puppeteer Issue With Discussion](https://github.com/Googlechrome/puppeteer/issues/290)
+   * [Puppeteer Chromium Sandbox Issue on Debian Linux](https://github.com/Googlechrome/puppeteer/issues/290)
 
 ## Linux Server Setup Notes
 
@@ -28,7 +28,7 @@ Group=nodejs
 [Install]
 WantedBy=multi-user.target
 ```
-This example assumes you need the CHROME_DEVL_SANDBOX environment variable as a workaround to Chromium sandbox issues and also assumes nodejs is installed at _/opt/nodejs/v10.1.0_ and installed puppet-show globally (-g option).  Now execute the following to start the service and ensure it starts on machine boot:
+This example assumes you need the CHROME_DEVL_SANDBOX environment variable as a workaround to Chromium sandbox issues and also assumes nodejs is installed at _/opt/nodejs/v10.1.0_ and puppet-show was installed globally (-g option).  Now execute the following to start the service and ensure it starts on machine boot:
 
 ```bash
 systemctl enable puppet-show
