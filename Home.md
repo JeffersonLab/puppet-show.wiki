@@ -2,7 +2,7 @@
 
 ## Troubleshooting
 
-### 1. Chromium won't launch
+### Chromium won't launch
 By default the Puppeteer library will download it's own instance of Chromium, and it might not run on your server.  To determine whether you have this issue you can attempt to manually launch Chromium from _node_modules/puppeteer/.local-chromium_.
 See the following resources for solutions: 
    * [Puppeteer Troubleshooting Guide](https://github.com/GoogleChrome/puppeteer/blob/master/docs/troubleshooting.md)
