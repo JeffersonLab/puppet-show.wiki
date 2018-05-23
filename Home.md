@@ -28,7 +28,7 @@ Group=nodejs
 [Install]
 WantedBy=multi-user.target
 ```
-This example assumes you need the CHROME_DEVL_SANDBOX environment variable as a workaround to Chromium sandbox issues and also assumes nodejs is installed at _/opt/nodejs/v10.1.0_ and puppet-show was installed globally (-g option).  Now execute the following to start the service and ensure it starts on machine boot:
+This example assumes you need the CHROME_DEVL_SANDBOX environment variable as a workaround to Chromium sandbox issues and also assumes nodejs is installed at _/opt/nodejs/v10.1.0_ and puppet-show was installed globally (-g option).  You should probably run this service with a dedicated service account with limited privileges, the example uses user _nodejs_.  Now execute the following to start the service and ensure it starts on machine boot:
 
 ```bash
 systemctl enable puppet-show
